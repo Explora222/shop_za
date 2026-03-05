@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop.za - Your Premium E-Commerce Store</title>
+    <meta name="description"
+        content="Shop the best products at Shop.za. Premium tech and lifestyle products in South Africa.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" id="home-link">Shop.za</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" id="nav-products">Products</a></li>
+                    <li id="nav-auth"><a href="#" id="login-link">Login</a></li>
+                    <li>
+                        <a href="#" id="cart-link" class="cart-btn">
+                            Cart <span id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main id="main-content">
+
+    </main>
+
+
+    <footer class="footer">
+        <p>Designed By Shumani Monyai</p>
+    </footer>
+
+
+    <template id="products-template">
+        <section class="hero">
+            <h1>Welcome to Shop.za</h1>
+            <p>Discover premium products curated for you.</p>
+        </section>
+        <section class="products-section">
+            <h2 class="section-title">Our Products</h2>
+            <div id="products-grid" class="grid">
+
+                <div class="loading-spinner"></div>
+            </div>
+        </section>
+    </template>
+
+    <template id="product-detail-template">
+        <div class="product-detail-container">
+
+        </div>
+    </template>
+
+    <template id="cart-template">
+        <section class="cart-section">
+            <h2 class="section-title">Your Shopping Cart</h2>
+            <div class="cart-container" id="cart-wrapper">
+                <div id="cart-items" class="cart-items">
+
+                </div>
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Total:</span>
+                        <span id="cart-total-price">ZAR 0.00</span>
+                    </div>
+                    <button class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+                    <p id="checkout-error" class="form-error" style="margin-top: 1rem;"></p>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="login-template">
+        <section class="auth-section">
+            <div class="auth-card">
+                <h2>Login</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required placeholder="Enter your password">
+                    </div>
+                    <div class="form-error" id="login-error"></div>
+                    <button type="submit" class="btn btn-primary btn-block">Login</button>
+                    <p class="auth-switch">Don't have an account? <a href="#" id="switch-to-register">Register here</a>.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </template>
+
+    <template id="register-template">
+        <section class="auth-section">
+            <div class="auth-card">
+                <h2>Register</h2>
+                <form id="register-form">
+                    <div class="form-group">
+                        <label for="reg-name">Full Name</label>
+                        <input type="text" id="reg-name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Email</label>
+                        <input type="email" id="reg-email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Password</label>
+                        <input type="password" id="reg-password" required placeholder="Create a password">
+                    </div>
+                    <div class="form-error" id="reg-error"></div>
+                    <button type="submit" class="btn btn-primary btn-block">Register</button>
+                    <p class="auth-switch">Already have an account? <a href="#" id="switch-to-login">Login here</a>.</p>
+                </form>
+            </div>
+        </section>
+    </template>
+
+    <template id="checkout-template">
+        <section class="checkout-section auth-section">
+            <div class="auth-card" style="text-align: center;">
+                <h2 style="color: var(--success); margin-bottom: 1rem;">Order Successful!</h2>
+                <p style="margin-bottom: 2rem;">Your order has been placed successfully.</p>
+                <button class="btn btn-primary" id="back-home-btn">Continue Shopping</button>
+            </div>
+        </section>
+    </template>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
